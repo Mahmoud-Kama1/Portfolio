@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramadan Sakr — Civil Engineer</title>
+<meta name="description" content="Ramadan Sakr — Civil Engineer specializing in reinforced concrete structural site works, structural analysis and site execution.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== PRELOADER ===== -->
+<div class="preloader" id="preloader">
+  <div class="preloader-grid"></div>
+  <div class="preloader-mark">
+    <svg viewBox="0 0 120 120" class="preloader-ring">
+      <circle cx="60" cy="60" r="52"></circle>
+    </svg>
+    <span>RS</span>
+  </div>
+  <p class="preloader-label">LOADING SHEET 01/06</p>
+</div>
+
+<!-- ===== SCROLL PROGRESS ===== -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#home" class="brand">
+      <span class="brand-mark">RS</span>
+      <span class="brand-text">Ramadan&nbsp;Sakr</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active" data-section="home"><span>01</span>Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about"><span>02</span>About</a></li>
+      <li><a href="#experience" class="nav-link" data-section="experience"><span>03</span>Experience</a></li>
+      <li><a href="#education" class="nav-link" data-section="education"><span>04</span>Education</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills"><span>05</span>Skills</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects"><span>06</span>Work</a></li>
+      <li><a href="#contact" class="nav-link nav-cta" data-section="contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header id="home" class="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-inner">
+
+    <div class="hero-copy">
+      <div class="titleblock" data-aos>
+        <div class="titleblock-row">
+          <span class="titleblock-label">PROJECT</span>
+          <span class="titleblock-value">Career Portfolio</span>
+        </div>
+        <div class="titleblock-row">
+          <span class="titleblock-label">DRAWN BY</span>
+          <span class="titleblock-value">Ramadan Sakr</span>
+        </div>
+        <div class="titleblock-row">
+          <span class="titleblock-label">SCALE</span>
+          <span class="titleblock-value">1 : 1</span>
+        </div>
+        <div class="titleblock-row">
+          <span class="titleblock-label">SHEET</span>
+          <span class="titleblock-value">01 of 06</span>
+        </div>
+      </div>
+
+      <p class="hero-eyebrow" data-aos>Structural Site Engineering</p>
+      <h1 class="hero-name" data-aos>Ramadan<br>Sakr</h1>
+      <h2 class="hero-typing" data-aos>
+        <span id="typedText"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-intro" data-aos>
+        Civil engineering graduate with an excellent grade on a reinforced-concrete
+        structural design project, and hands-on site experience executing and
+        inspecting structural and finishing works from foundation to handover.
+      </p>
+
+      <div class="hero-actions" data-aos>
+        <a href="RamadanSakr_CV.pdf" class="btn btn-primary" download>
+          <i class="fa-solid fa-arrow-down"></i> Download CV
+        </a>
+        <a href="#experience" class="btn btn-outline">
+          <i class="fa-solid fa-diagram-project"></i> View Experience
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          Contact Me <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="hero-social" data-aos>
+        <a href="mailto:ramadansakr192@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+201033154639" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+        <span class="hero-social-loc"><i class="fa-solid fa-location-dot"></i> Zifta, Gharbia, Egypt</span>
+      </div>
+    </div>
+
+    <div class="hero-visual" data-aos>
+      <div class="blueprint-frame">
+        <div class="frame-tape frame-tape-tl"></div>
+        <div class="frame-tape frame-tape-br"></div>
+        <div class="photo-wrap">
+          <div class="photo-placeholder" id="heroPhoto">
+            <i class="fa-solid fa-helmet-safety"></i>
+          </div>
+        </div>
+        <svg class="rebar-line" viewBox="0 0 400 60" preserveAspectRatio="none">
+          <path d="M0 30 Q 20 5, 40 30 T 80 30 T 120 30 T 160 30 T 200 30 T 240 30 T 280 30 T 320 30 T 360 30 T 400 30" />
+        </svg>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-num" data-count="12">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Floors Supervised<br>(G+12 Residential)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">Summer Site<br>Internships</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-count="345" data-decimal="2">0</span>
+          <span class="stat-label">Graduation GPA<br>out of 4.00</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span>SCROLL</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </a>
+</header>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section section-paper">
+  <div class="section-inner">
+    <div class="section-head" data-aos>
+      <span class="eyebrow-tag"><i class="fa-solid fa-compass-drafting"></i> 02 — About</span>
+      <h2>Built on site,<br>grounded in theory.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text" data-aos>
+        <p class="lead-quote">
+          "Motivated civil engineering fresh graduate with an excellent grade on
+          the reinforced-concrete graduation project — comfortable executing and
+          inspecting structural site works against engineering specs, and eager
+          to bring that field discipline to a full-time site engineering role."
+        </p>
+        <p>
+          My background pairs structural theory — SAP2000, ETABS, SAFE and spColumn
+          analysis — with real jobsite hours: verifying reinforcement steel,
+          shuttering layout and concrete pours on a G+12 residential tower, then
+          moving into finishing works across masonry, plastering and first-fix
+          MEP handovers. I read a drawing and I read a slab the same way: carefully,
+          and against spec.
+        </p>
+        <div class="about-langs">
+          <div class="lang-item">
+            <div class="lang-row"><span>Arabic</span><span>Proficient</span></div>
+            <div class="lang-bar"><div class="lang-fill" data-width="100"></div></div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-row"><span>English</span><span>Advanced</span></div>
+            <div class="lang-bar"><div class="lang-fill" data-width="85"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="about-card" data-aos>
+        <div class="titleblock titleblock-light">
+          <div class="titleblock-row"><span class="titleblock-label">LOCATION</span><span class="titleblock-value">Zifta, Gharbia, Egypt</span></div>
+          <div class="titleblock-row"><span class="titleblock-label">PHONE</span><span class="titleblock-value">01033154639</span></div>
+          <div class="titleblock-row"><span class="titleblock-label">EMAIL</span><span class="titleblock-value">ramadansakr192@gmail.com</span></div>
+          <div class="titleblock-row"><span class="titleblock-label">STATUS</span><span class="titleblock-value">Fresh Graduate</span></div>
+          <div class="titleblock-row"><span class="titleblock-label">FOCUS</span><span class="titleblock-value">Structural &amp; Finishing Site Works</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section id="experience" class="section section-blueprint">
+  <div class="section-inner">
+    <div class="section-head" data-aos>
+      <span class="eyebrow-tag eyebrow-tag-light"><i class="fa-solid fa-hard-hat"></i> 03 — Experience</span>
+      <h2 class="text-light">Time on the jobsite.</h2>
+    </div>
+
+    <div class="dimension-timeline">
+      <div class="dimension-line"></div>
+
+      <div class="dim-item" data-aos>
+        <div class="dim-tick"></div>
+        <div class="dim-card">
+          <div class="dim-card-head">
+            <h3>Civil Site Engineer Intern</h3>
+            <span class="dim-date">2023 · 2024 · 2025 (Summer Breaks)</span>
+          </div>
+          <p class="dim-company">Arab Contractors — Al Mokawloon Al Arab</p>
+          <p>
+            Three consecutive summers of hands-on site experience on a G+12
+            residential building. Built practical skill executing and inspecting
+            structural concrete work: verifying reinforcement steel, checking
+            shuttering layout, and supervising concrete pours for foundations,
+            columns and slabs against engineering drawings.
+          </p>
+          <div class="dim-tags">
+            <span>Reinforcement Steel</span><span>Shuttering &amp; Formwork</span><span>Concrete Pours</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dim-item" data-aos>
+        <div class="dim-tick"></div>
+        <div class="dim-card">
+          <div class="dim-card-head">
+            <h3>Finishing Site Engineer Intern</h3>
+            <span class="dim-date">2025</span>
+          </div>
+          <p class="dim-company">Talaat Moustafa Group (TMG)</p>
+          <p>
+            Intensive field training in masonry and core architectural finishing
+            works — executing and inspecting blockwork, mastering site handover
+            and inspection procedures for plastering (mashrabiya), first-fix
+            plumbing and electrical installations.
+          </p>
+          <div class="dim-tags">
+            <span>Masonry &amp; Blockwork</span><span>Plastering</span><span>First-Fix MEP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section id="education" class="section section-paper">
+  <div class="section-inner">
+    <div class="section-head" data-aos>
+      <span class="eyebrow-tag"><i class="fa-solid fa-graduation-cap"></i> 04 — Education</span>
+      <h2>Drawings before the site.</h2>
+    </div>
+
+    <div class="edu-grid">
+      <div class="edu-card edu-card-featured" data-aos>
+        <div class="edu-card-top">
+          <span class="edu-date">Oct 2021 — Jul 2026</span>
+          <span class="edu-grade">GPA 3.45 / 4.00</span>
+        </div>
+        <h3>Bachelor's Degree in Civil Engineering</h3>
+        <p class="edu-school">Faculty of Engineering — El Shorouk Academy</p>
+        <p>
+          Graduation project: <em>Design of Reinforced Concrete Structures</em>,
+          graded Excellent. Structural analysis with SAP2000, ETABS, SAFE and
+          spColumn; drafting in AutoCAD.
+        </p>
+        <div class="dim-tags">
+          <span>SAP2000</span><span>ETABS</span><span>SAFE</span><span>spColumn</span><span>AutoCAD</span>
+        </div>
+      </div>
+
+      <div class="edu-card" data-aos>
+        <div class="edu-card-top">
+          <span class="edu-date">Completed</span>
+        </div>
+        <h3>Professional Diploma in Site Execution</h3>
+        <p class="edu-school">Benha University (El-Sharnouby)</p>
+      </div>
+
+      <div class="edu-card edu-card-progress" data-aos>
+        <div class="edu-card-top">
+          <span class="edu-date">In Progress</span>
+        </div>
+        <h3>Professional Diploma in Finishing Works</h3>
+        <p class="edu-school">El-Sharnouby Track</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="section section-dark">
+  <div class="section-inner">
+    <div class="section-head" data-aos>
+      <span class="eyebrow-tag eyebrow-tag-light"><i class="fa-solid fa-drafting-compass"></i> 05 — Skills</span>
+      <h2 class="text-light">Specification &amp; toolset.</h2>
+    </div>
+
+    <div class="skills-bars" data-aos>
+      <div class="skillbar">
+        <div class="skillbar-row"><span>Team Work</span><span class="skillbar-pct">92%</span></div>
+        <div class="skillbar-track"><div class="skillbar-fill" data-width="92"></div></div>
+      </div>
+      <div class="skillbar">
+        <div class="skillbar-row"><span>Handling Problems</span><span class="skillbar-pct">90%</span></div>
+        <div class="skillbar-track"><div class="skillbar-fill" data-width="90"></div></div>
+      </div>
+    </div>
+
+    <div class="skills-categories">
+      <div class="skill-cat" data-aos>
+        <div class="skill-cat-icon"><i class="fa-solid fa-cube"></i></div>
+        <h4>Structural Analysis</h4>
+        <ul>
+          <li>SAP2000</li><li>ETABS</li><li>SAFE</li><li>spColumn</li>
+        </ul>
+      </div>
+      <div class="skill-cat" data-aos>
+        <div class="skill-cat-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+        <h4>Drafting &amp; Design</h4>
+        <ul>
+          <li>AutoCAD</li><li>Reinforced Concrete Detailing</li>
+        </ul>
+      </div>
+      <div class="skill-cat" data-aos>
+        <div class="skill-cat-icon"><i class="fa-solid fa-trowel"></i></div>
+        <h4>Site Execution</h4>
+        <ul>
+          <li>Reinforcement &amp; Shuttering</li><li>Concrete Pour Supervision</li>
+          <li>Masonry &amp; Blockwork</li><li>Plastering &amp; Finishing</li>
+          <li>First-Fix MEP Coordination</li>
+        </ul>
+      </div>
+      <div class="skill-cat" data-aos>
+        <div class="skill-cat-icon"><i class="fa-solid fa-file-lines"></i></div>
+        <h4>Office &amp; Reporting</h4>
+        <ul>
+          <li>Microsoft Word</li><li>Excel</li><li>PowerPoint</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS / KEY SITE WORKS ===== -->
+<section id="projects" class="section section-paper">
+  <div class="section-inner">
+    <div class="section-head" data-aos>
+      <span class="eyebrow-tag"><i class="fa-solid fa-building"></i> 06 — Key Site Works</span>
+      <h2>What got built.</h2>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card" data-aos>
+        <div class="project-card-media">
+          <i class="fa-solid fa-building-columns"></i>
+          <span class="project-tag">Structural</span>
+        </div>
+        <div class="project-card-body">
+          <h3>G+12 Residential Building</h3>
+          <p class="project-client">Arab Contractors (Al Mokawloon Al Arab)</p>
+          <p>
+            Structural concrete works across a twelve-storey residential tower —
+            reinforcement steel verification, shuttering layout checks and
+            concrete pour supervision for foundations, columns and slabs.
+          </p>
+          <div class="dim-tags"><span>Foundations</span><span>Columns</span><span>Slabs</span></div>
+        </div>
+      </article>
+
+      <article class="project-card" data-aos>
+        <div class="project-card-media">
+          <i class="fa-solid fa-trowel-bricks"></i>
+          <span class="project-tag">Finishing</span>
+        </div>
+        <div class="project-card-body">
+          <h3>Finishing Works Program</h3>
+          <p class="project-client">Talaat Moustafa Group (TMG)</p>
+          <p>
+            Field training across masonry and architectural finishing —
+            blockwork inspection, plastering (mashrabiya) handovers, and
+            first-fix plumbing and electrical coordination.
+          </p>
+          <div class="dim-tags"><span>Masonry</span><span>Plastering</span><span>MEP First-Fix</span></div>
+        </div>
+      </article>
+
+      <article class="project-card" data-aos>
+        <div class="project-card-media">
+          <i class="fa-solid fa-diagram-project"></i>
+          <span class="project-tag">Graduation Project</span>
+        </div>
+        <div class="project-card-body">
+          <h3>Design of Reinforced Concrete Structures</h3>
+          <p class="project-client">Faculty of Engineering — El Shorouk Academy</p>
+          <p>
+            Full structural design project graded Excellent — analysis and
+            design carried out in SAP2000, ETABS, SAFE and spColumn, drafted
+            in AutoCAD.
+          </p>
+          <div class="dim-tags"><span>Grade: Excellent</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section section-blueprint">
+  <div class="section-inner">
+    <div class="section-head" data-aos>
+      <span class="eyebrow-tag eyebrow-tag-light"><i class="fa-solid fa-envelope-open-text"></i> Contact</span>
+      <h2 class="text-light">Let's talk site plans.</h2>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info" data-aos>
+        <a class="contact-card" href="tel:+201033154639">
+          <i class="fa-solid fa-phone"></i>
+          <div><span>Phone</span><p>01033154639</p></div>
+        </a>
+        <a class="contact-card" href="mailto:ramadansakr192@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+          <div><span>Email</span><p>ramadansakr192@gmail.com</p></div>
+        </a>
+        <div class="contact-card">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><span>Location</span><p>Zifta, Gharbia, Egypt</p></div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" data-aos>
+        <div class="form-row">
+          <label>Full Name</label>
+          <input type="text" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-row">
+          <label>Subject</label>
+          <input type="text" name="subject" placeholder="Site engineer opportunity">
+        </div>
+        <div class="form-row">
+          <label>Message</label>
+          <textarea name="message" rows="4" placeholder="Tell me about the role or project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">
+          <i class="fa-solid fa-paper-plane"></i> Send Message
+        </button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="titleblock titleblock-footer">
+      <div class="titleblock-row"><span class="titleblock-label">DRAWN BY</span><span class="titleblock-value">Ramadan Sakr</span></div>
+      <div class="titleblock-row"><span class="titleblock-label">SHEET</span><span class="titleblock-value">06 of 06 — END</span></div>
+      <div class="titleblock-row"><span class="titleblock-label">©</span><span class="titleblock-value">2026 All Rights Reserved</span></div>
+    </div>
+    <div class="footer-social">
+      <a href="mailto:ramadansakr192@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="tel:+201033154639" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
